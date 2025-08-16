@@ -1,0 +1,146 @@
+:root {
+  --White: hsl(0, 0%, 100%);
+  --Stone-100: hsl(30, 54%, 90%);
+  --Stone-150: hsl(30, 18%, 87%);
+  --Stone-600: hsl(30, 10%, 34%);
+  --Stone-900: hsl(24, 5%, 18%);
+  --Brown-800: hsl(14, 45%, 36%);
+  --Rose-800: hsl(332, 51%, 32%);
+  --Rose-50: hsl(330, 100%, 98%);
+}
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body{
+  font-family: 'Inter', sans-serif;
+  background-color: var(--Stone-100);
+}
+main{
+  display: flex;;
+  justify-content: center;
+  align-items: center;
+  margin: 30px 0;
+}
+.container{
+  border-radius: 30px;
+  height: 1735px;
+  width: 600px;
+  background-color: var(--White);
+}
+.content{
+  padding: 20px;
+  margin: 20px;
+}
+.image{
+  width: 100%;
+  height: 275px;
+  border-radius: 30px;
+}
+.image img{
+  width: 100%;
+  height: 100%;
+  border-radius: 30px;
+  margin: 2px;
+  padding: 5px;
+}
+.m-h h1{
+  margin: 12px;
+  font-size: 36px;
+}
+.m-h .h1{
+  margin: 12px;
+  font-size: 16px;
+  color: var(--Stone-600);
+}
+.preperation-time{
+  background-color: var(--Rose-50);
+  padding: 23px;
+  border-radius: 10px;  
+  margin: 10px 0;
+}
+.preperation-time .p-t{
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--Rose-800);
+  padding: 10px 0;
+} 
+.preperation-time .pre{
+  text-decoration: var(--Stone-600);
+  font-size: 14px;
+  color: var(--Stone-600);
+  margin: 12px;
+}
+.pre li{
+  list-style: disc;
+  color: var(--Stone-600);
+  font-size: 14px;
+margin-bottom: 12px;}
+.ing{
+  color: var(--Brown-800);
+  font-size: 36px;
+  padding: 12px;
+}
+.m-ing{
+  color: var(--Stone-600);
+  font-size: 16px;
+  padding: 12px;
+}
+.m-ing li::marker{
+  color: var(--Brown-800);
+}
+.m-ing li{
+  list-style: disc;
+  color: var(--Stone-600);
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+.ins{
+color: var(--Brown-800);
+font-size: 36px;
+padding: 12px;}
+.m-ins{
+  color: var(--Stone-600);
+  font-size: 16px;
+  padding: 12px;
+}
+.m-ins li{
+  color: var(--Stone-600);
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+.m-ins li::marker{
+  color: var(--Brown-800);
+  font-size: 16px;
+}
+hr{
+  background-color: var(--Stone-600);
+  color: var(--Stone-600);
+}
+.nutri{
+  color: var(--Brown-800);
+  font-size: 36px;
+  padding: 12px;
+}
+.nut{
+  color: var(--Stone-600);
+  font-size: 16px;
+  padding: 12px;
+}
+table{
+  width: 100%;
+  width: 100%; /* The table should fill its container */
+  table-layout: fixed;
+  margin-bottom: 12px;
+  margin-top: 12px;
+}
+td{
+  color: var(--Stone-600);
+  padding: 10px; /* Optional: adds internal padding to the cells */
+  text-align: left; /* Optional: aligns text to the left */
+}
+.brown{
+  color: var(--Brown-800);
+  font-weight: bolder;
+}
